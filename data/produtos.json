@@ -1,0 +1,267 @@
+[
+  {
+    "nome": "11C33 (Pionner)",
+    "homofermentativo": {
+      "concentracao": 121000000000,
+      "composicao": "Lactobacillus plantarum + enterococcus faecium"
+    },
+    "heterofermentativo": {
+      "concentracao": 110000000000,
+      "composicao": "Lactobacillus buchneri"
+    }
+  },
+  {
+    "nome": "11CFT (Pionner)",
+    "homofermentativo": {
+      "concentracao": 110000000000,
+      "composicao": "Lactobacillus casei"
+    },
+    "heterofermentativo": {
+      "concentracao": 110000000000,
+      "composicao": "Lactobacillus buchneri"
+    }
+  },
+  {
+    "nome": "BioTrato (SLO)",
+    "homofermentativo": {
+      "concentracao": 4500000000,
+      "composicao": "Lactobacillus acidophilus + lactobacillus plantarum + Enterococcus faecium + Pediococcus acidilactici"
+    },
+    "heterofermentativo": {
+      "concentracao": 2500000000,
+      "composicao": "Lactobacillus buchneri + Propionibacterium acidipropionici + lactobacillus curvatus"
+    }
+  },
+  {
+    "nome": "Kerasil (kera)",
+    "homofermentativo": {
+      "concentracao": 80000000000,
+      "composicao": "Lactobacillus plantarum + Pediococcus acidilactici"
+    }
+  },
+  {
+    "nome": "Kerasil grão úmido (kera)",
+    "homofermentativo": {
+      "concentracao": 40000000000,
+      "composicao": "Lactobacillus plantarum"
+    },
+    "heterofermentativo": {
+      "concentracao": 26000000000,
+      "composicao": "Propionibacterium acidipropionici"
+    }
+  },
+  {
+    "nome": "Kerasil+ (Kera)",
+    "homofermentativo": {
+      "concentracao": 52000000000,
+      "composicao": "Lactobacillus plantarum+ Pediococcus acidilactici"
+    },
+    "heterofermentativo": {
+      "concentracao": 14000000000,
+      "composicao": "Propionibacterium acidipropionici"
+    }
+  },
+  {
+    "nome": "Lactosilo Gold (BASF)",
+    "homofermentativo": {
+      "concentracao": 60000000000,
+      "composicao": ""
+    },
+    "heterofermentativo": {
+      "concentracao": 10000000000,
+      "composicao": "Lactobacillus buchneri"
+    }
+  },
+  {
+    "nome": "Magniva Basic (Lallemand)",
+    "homofermentativo": {
+      "concentracao": 50000000000,
+      "composicao": "Lactobacillus plantarum + Pediococcus acidilactici"
+    }
+  },
+  {
+    "nome": "Magniva Classic (Lallemand)",
+    "homofermentativo": {
+      "concentracao": 52500000000,
+      "composicao": "Lactobacillus plantarum + Pediococcus acidilactici +enterococcus faecium + Liglactobacillus salivarius"
+    }
+  },
+  {
+    "nome": "Magniva Platinum 1 (lallemand)",
+    "homofermentativo": {
+      "concentracao": 150000000000,
+      "composicao": "Lactobacillus hilgard"
+    },
+    "heterofermentativo": {
+      "concentracao": 150000000000,
+      "composicao": "Lactobacillus buchneri"
+    }
+  },
+  {
+    "nome": "Magniva Steel (lallemand)",
+    "heterofermentativo": {
+      "concentracao": 100000000000,
+      "composicao": "Lactobacillus buchneri"
+    }
+  },
+  {
+    "nome": "PradoSilo Milho (Prado)",
+    "homofermentativo": {
+      "concentracao": 30000000000,
+      "composicao": "Lactobacillus plantarum + acidophilus"
+    },
+    "heterofermentativo": {
+      "concentracao": 45000000000,
+      "composicao": "Lactobacillus buchneri + Propionibacterium acidipropionici"
+    }
+  },
+  {
+    "nome": "PradoSilo Pastagens (Prado)",
+    "homofermentativo": {
+      "concentracao": 70000000000,
+      "composicao": "Lactobacillus acidophilus + Lactobacillus plantarum + Pediococcus acidilactici + pentosaceus"
+    }
+  },
+  {
+    "nome": "RealSilo (Biotrop)",
+    "homofermentativo": {
+      "concentracao": 15400000000,
+      "composicao": "Lactobacillus plantarum + Enterococcus faecium + Pediococcus acidilactici + lactococcus lactis"
+    }
+  },
+  {
+    "nome": "SiloBov (J.A)",
+    "homofermentativo": {
+      "concentracao": 60000000000,
+      "composicao": "Lactobacillus plantarum + Pediococcus acidilactici + Pediococcus pentosaceus"
+    },
+    "heterofermentativo": {
+      "concentracao": 40000000000,
+      "composicao": "Lactobacillus buchneri + Propionibacterium acidipropionici"
+    }
+  },
+  {
+    "nome": "Silomax Milho (Matsuda)",
+    "homofermentativo": {
+      "concentracao": 24000000000,
+      "composicao": "Lactobacillus plantarum"
+    },
+    "heterofermentativo": {
+      "concentracao": 56000000000,
+      "composicao": "Lactobacillus buchneri + Propionibacterium acidipropionici"
+    }
+  },
+  {
+    "nome": "Silomeve (Imeve)",
+    "homofermentativo": {
+      "concentracao": 60000000000,
+      "composicao": "Lactobacillus acidophilus + Lactobacillus plantarum + Enterococcus Faecium"
+    },
+    "heterofermentativo": {
+      "concentracao": 40000000000,
+      "composicao": "Lactobacillus buchneri + Propionibacterium acidipropionici"
+    }
+  },
+  {
+    "nome": "Silomeve Multi (Imeve)",
+    "homofermentativo": {
+      "concentracao": 78400000000,
+      "composicao": "Lactobacillus acidophilus + Lactobacillus plantarum + Enterococcus Faecium + Lactococcus Lactis + Lactobacillus curvatus + Pediococcus acidilactici + Bacillus subtilis"
+    },
+    "heterofermentativo": {
+      "concentracao": 22400000000,
+      "composicao": "Lactobacillus buchneri + Propionibacterium acidipropionici"
+    }
+  },
+  {
+    "nome": "Silomeve Plus (Imeve)",
+    "homofermentativo": {
+      "concentracao": 140000000000,
+      "composicao": ""
+    },
+    "heterofermentativo": {
+      "concentracao": 40000000000,
+      "composicao": "Lactobacillus buchneri + Propionibacterium acidipropionici"
+    }
+  },
+  {
+    "nome": "SiloPro",
+    "homofermentativo": {
+      "concentracao": 15000000000,
+      "composicao": "Lactobacillus curvatus + Pediococcus acidilactici"
+    },
+    "heterofermentativo": {
+      "concentracao": 60000000000,
+      "composicao": "Lactobacillus buchneri + Propionibacterium acidipropionici"
+    }
+  },
+  {
+    "nome": "SiloSolveAS (Ourofino)",
+    "homofermentativo": {
+      "concentracao": 37500000000,
+      "composicao": "Lactobacillus plantarum + Enterococcus faecium"
+    },
+    "heterofermentativo": {
+      "concentracao": 37500000000,
+      "composicao": "Lactobacillus buchneri"
+    }
+  },
+  {
+    "nome": "SiloSolveFC (Ourofino)",
+    "homofermentativo": {
+      "concentracao": 37500000000,
+      "composicao": "Lactococcus lactis"
+    },
+    "heterofermentativo": {
+      "concentracao": 37500000000,
+      "composicao": "Lactobacillus buchneri"
+    }
+  },
+  {
+    "nome": "SiloSolveMC (Ourofino)",
+    "homofermentativo": {
+      "concentracao": 75000000000,
+      "composicao": "Lactobacillus plantarum + Lactococcus Lactis + Enterococcus Faecium"
+    }
+  },
+  {
+    "nome": "SiloTrato (Basso Pancotte)",
+    "homofermentativo": {
+      "concentracao": 600000000000,
+      "composicao": "Lactobacillus acidophilus + Lactobacillus plantarum + Enterococcus Faecium + Lactococcus Lactis + Lactobacillus curvatus + Pediococcus acidilactici"
+    },
+    "heterofermentativo": {
+      "concentracao": 200000000000,
+      "composicao": "Lactobacillus buchneri + Propionibacterium acidipropionici"
+    }
+  },
+  {
+    "nome": "SiloVaxx",
+    "homofermentativo": {
+      "concentracao": 60000000000,
+      "composicao": "Lactobacillus acidophilus + Lactobacillus plantarum + Enterococcus Faecium"
+    },
+    "heterofermentativo": {
+      "concentracao": 40000000000,
+      "composicao": "Lactobacillus buchneri + Propionibacterium acidipropionici"
+    }
+  },
+  {
+    "nome": "SiloVaxx Ultra",
+    "heterofermentativo": {
+      "concentracao": 100000000000,
+      "composicao": "Lactobacillus buchneri"
+    }
+  },
+  {
+    "nome": "SuperSilo (Cesaro)",
+    "homofermentativo": {
+      "concentracao": 60000000000,
+      "composicao": "Lactobacillus acidophilus + Lactobacillus plantarum + Enterococcus Faecium"
+    },
+    "heterofermentativo": {
+      "concentracao": 40000000000,
+      "composicao": "Lactobacillus buchneri + Propionibacterium acidipropionici"
+    }
+  }
+]
